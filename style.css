@@ -1000,3 +1000,26 @@ button {
   background: #ffffff !important;
   color: #080808 !important;
 }
+
+/* FINAL OVERRIDE - BLACK WHITE */
+:root {
+  --bg: #080808 !important;
+  --bg2: #111111 !important;
+  --bg3: #1c1c1c !important;
+  --purple: #ffffff !important;
+  --blue: #ffffff !important;
+  --text: #ffffff !important;
+  --muted: #bdbdbd !important;
+  --border: rgba(255,255,255,.2) !important;
+  --gradient: linear-gradient(135deg,#ffffff,#999999) !important;
+}
+
+body {
+  background: #080808 !important;
+  color: #ffffff !important;
+}
+
+button {
+  background: #ffffff !important;
+  color: #080808 !important;
+}
