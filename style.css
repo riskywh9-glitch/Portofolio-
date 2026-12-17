@@ -1169,3 +1169,49 @@ strong, b, em, i {
   -webkit-text-fill-color: #ffffff !important;
 }
 
+
+/* ===== FINAL: ALL TEXT PURE WHITE ===== */
+
+:root {
+  --text: #ffffff !important;
+  --muted: #ffffff !important;
+  --purple: #ffffff !important;
+  --blue: #ffffff !important;
+}
+
+html,
+body {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+body *,
+body *::before,
+body *::after {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+}
+
+input,
+textarea,
+select,
+button,
+.btn {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+svg,
+svg * {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
