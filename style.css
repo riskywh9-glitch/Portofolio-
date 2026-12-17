@@ -1083,3 +1083,63 @@ input, textarea {
     max-width: 100%;
   }
 }
+
+/* ===== FINAL GLOBAL BLACK & WHITE THEME ===== */
+
+html, body {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+body * {
+  color: #ffffff !important;
+}
+
+body,
+header,
+nav,
+main,
+section,
+footer,
+.hero,
+.container,
+.card,
+.project-card,
+.skill-card,
+.modal,
+.menu,
+#menu {
+  background-color: #000000 !important;
+}
+
+button,
+.btn {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+input,
+textarea,
+select {
+  background: #111111 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #cccccc !important;
+}
+
+a:hover,
+button:hover,
+.btn:hover {
+  color: #cccccc !important;
+}
+
+::selection {
+  background: #ffffff;
+  color: #000000;
+}
+
