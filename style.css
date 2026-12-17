@@ -1023,3 +1023,63 @@ button {
   background: #ffffff !important;
   color: #080808 !important;
 }
+
+
+/* ===== FINAL PREMIUM BLACK WHITE ===== */
+
+:root {
+  --bg: #080808;
+  --bg2: #111111;
+  --bg3: #1c1c1c;
+  --purple: #ffffff;
+  --blue: #ffffff;
+  --text: #ffffff;
+  --muted: #bdbdbd;
+  --border: rgba(255,255,255,.2);
+  --gradient: linear-gradient(135deg,#ffffff,#999999);
+}
+
+body {
+  background: #080808 !important;
+  color: #ffffff !important;
+}
+
+header, section, footer {
+  background-color: transparent;
+}
+
+h1,h2,h3,h4,p,a,span {
+  color: #ffffff;
+}
+
+button, .btn {
+  background: #ffffff;
+  color: #080808;
+  border-color: #ffffff;
+}
+
+button:hover, .btn:hover {
+  background: #cccccc;
+  color: #080808;
+}
+
+.card, .project-card, .skill-card {
+  background: #111111;
+  border-color: rgba(255,255,255,.2);
+}
+
+input, textarea {
+  background: #111111;
+  color: #ffffff;
+  border-color: #555555;
+}
+
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  img {
+    max-width: 100%;
+  }
+}
