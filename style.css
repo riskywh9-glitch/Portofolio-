@@ -1143,3 +1143,29 @@ button:hover,
   color: #000000;
 }
 
+
+/* ===== FIX TOTAL SEMUA WARNA TULISAN ===== */
+
+html,
+body,
+body *,
+body *::before,
+body *::after {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+a,
+a:visited,
+a:hover,
+a:active,
+.nav a,
+.nav-link,
+.logo,
+h1, h2, h3, h4, h5, h6,
+p, span, li, label, small,
+strong, b, em, i {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
