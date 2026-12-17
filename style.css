@@ -974,3 +974,29 @@ nav ul a.active{
     justify-content:center;
   }
 }
+
+/* BLACK & WHITE PREMIUM THEME */
+:root {
+  --bg: #080808;
+  --bg2: #111111;
+  --bg3: #1c1c1c;
+  --purple: #ffffff;
+  --blue: #ffffff;
+  --text: #ffffff;
+  --muted: #bdbdbd;
+  --border: rgba(255,255,255,.2);
+}
+
+body {
+  background: #080808 !important;
+  color: #ffffff !important;
+}
+
+h1,h2,h3,h4,p,a,span {
+  color: #ffffff;
+}
+
+button {
+  background: #ffffff !important;
+  color: #080808 !important;
+}
