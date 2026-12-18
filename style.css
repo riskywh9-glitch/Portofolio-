@@ -1215,3 +1215,86 @@ svg * {
   stroke: #ffffff !important;
 }
 
+
+/* ===== RI$KI HARDI PREMIUM UPGRADE ===== */
+
+:root {
+  --lux-black: #07090d;
+  --lux-card: #11151d;
+  --lux-white: #f5f7fa;
+  --lux-blue: #399cff;
+  --lux-silver: #bfc8d5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--lux-black);
+  color: var(--lux-white);
+}
+
+header {
+  background: rgba(7, 9, 13, .92);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255,255,255,.09);
+}
+
+.logo {
+  color: var(--lux-white);
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+h1, h2, h3 {
+  color: var(--lux-white);
+  letter-spacing: -.5px;
+}
+
+button, .btn {
+  border-radius: 12px;
+  transition: .3s ease;
+}
+
+button:hover, .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(57,156,255,.2);
+}
+
+.card, .project-card, .skill-card {
+  background: linear-gradient(145deg, #151a24, #0b0e14);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 18px;
+  transition: .3s ease;
+}
+
+.card:hover, .project-card:hover, .skill-card:hover {
+  border-color: var(--lux-blue);
+  transform: translateY(-5px);
+}
+
+img {
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  .wrap {
+    width: 90%;
+  }
+
+  section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 9vw, 3.2rem);
+  }
+}
+
+/* ===== END PREMIUM UPGRADE ===== */
