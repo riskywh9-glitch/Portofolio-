@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0f24">
+<meta name="description" content="Portfolio pribadi Riski Hardi - Web Developer dan Kreator Digital.">
+<title>RISKI HARDI | Personal Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav class="wrap">
+<a href="#beranda" class="logo">RISKI HARDI</a>
+
+<button class="burger" id="burger" aria-label="Buka menu">☰</button>
+
+<ul id="menu">
+<li><a href="#beranda">Beranda</a></li>
+<li><a href="#tentang">Tentang</a></li>
+<li><a href="#proyek">Proyek</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section id="beranda" class="hero">
+<div class="wrap hero-grid">
+
+<div class="hero-text">
+<p class="hi">HALO, SAYA</p>
+<h1>RISKI HARDI</h1>
+
+<p class="role">
+Saya seorang <b id="typed">Web Developer</b>
+</p>
+
+<p class="lead">
+Kreator digital yang tertarik pada teknologi,
+website, desain, dan animasi berbasis AI.
+</p>
+
+<div class="btns">
+<a href="#proyek" class="btn">Lihat Proyek</a>
+<a href="#kontak" class="btn ghost">Hubungi Saya</a>
+</div>
+</div>
+
+<div class="photo">
+<img src="foto.jpg" alt="Foto profil Riski Hardi" id="foto">
+<span class="initials">RH</span>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="tentang">
+<div class="wrap reveal">
+
+<p class="section-label">KENALI SAYA</p>
+<h2>Tentang Saya</h2>
+
+<div class="about">
+<div>
+<p>
+Halo, saya <strong>Riski Hardi</strong>.
+Saya sedang mengembangkan kemampuan
+di bidang teknologi dan kreativitas digital.
+</p>
+
+<p>
+Saya tertarik membuat website, membangun
+proyek aplikasi, desain digital, dan
+video animasi menggunakan teknologi AI.
+</p>
+
+<p>
+Saya terus belajar dan mengembangkan
+ide menjadi karya digital.
+</p>
+</div>
+
+<div class="stats">
+<div class="stat">
+<strong>04</strong>
+<span>Proyek</span>
+</div>
+
+<div class="stat">
+<strong>03</strong>
+<span>Teknologi</span>
+</div>
+
+<div class="stat">
+<strong>100%</strong>
+<span>Semangat</span>
+</div>
+</div>
+</div>
+
+<h3>Keahlian</h3>
+
+<div class="chips">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Python</span>
+<span>Web Development</span>
+<span>AI Creativity</span>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="proyek" class="alt">
+<div class="wrap reveal">
+
+<p class="section-label">KARYA DIGITAL</p>
+<h2>Proyek Saya</h2>
+
+<div class="grid">
+
+<article class="card">
+<span class="num">01</span>
+<h3>Website Portfolio</h3>
+<p>
+Website pribadi RISKI HARDI untuk
+menampilkan profil, keahlian, dan karya digital.
+</p>
+<button class="btn sm" data-p="0">Lihat Detail</button>
+</article>
+
+<article class="card">
+<span class="num">02</span>
+<h3>WAZAWAKA STUDIO</h3>
+<p>
+Proyek studio kreatif untuk mengembangkan
+video dan animasi berbasis AI.
+</p>
+<button class="btn sm" data-p="1">Lihat Detail</button>
+</article>
+
+<article class="card">
+<span class="num">03</span>
+<h3>BOCAH NUSANTARA</h3>
+<p>
+Proyek studio animasi dengan cerita
+dan karakter original bertema Nusantara.
+</p>
+<button class="btn sm" data-p="2">Lihat Detail</button>
+</article>
+
+<article class="card">
+<span class="num">04</span>
+<h3>Other Projects</h3>
+<p>
+Eksperimen teknologi, desain,
+dan berbagai karya digital lainnya.
+</p>
+<button class="btn sm" data-p="3">Lihat Detail</button>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="kontak">
+<div class="wrap reveal">
+
+<p class="section-label">TERHUBUNG</p>
+<h2>Hubungi Saya</h2>
+
+<p class="lead">
+Punya ide atau ingin bekerja sama?
+Hubungi saya melalui kontak berikut.
+</p>
+
+<div class="contact">
+
+<a id="c-email" href="#">
+<b>Email</b>
+<span></span>
+</a>
+
+<a id="c-ig" href="#" target="_blank" rel="noopener">
+<b>Instagram</b>
+<span></span>
+</a>
+
+<a id="c-wa" href="#" target="_blank" rel="noopener">
+<b>WhatsApp</b>
+<span></span>
+</a>
+
+<a id="c-gh" href="#" target="_blank" rel="noopener">
+<b>GitHub</b>
+<span></span>
+</a>
+
+<a id="c-li" href="#" target="_blank" rel="noopener">
+<b>LinkedIn</b>
+<span></span>
+</a>
+
+</div>
+
+<form id="form" class="form">
+<h3>Kirim Pesan</h3>
+
+<input
+type="text"
+id="f-nama"
+placeholder="Nama Anda"
+required
+>
+
+<textarea
+id="f-pesan"
+rows="4"
+placeholder="Tulis pesan Anda..."
+required
+></textarea>
+
+<button class="btn" type="submit">
+Kirim Melalui WhatsApp
+</button>
+</form>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 RISKI HARDI. All Rights Reserved.</p>
+<p>Personal Portfolio | Digital Creator</p>
+</footer>
+
+<button id="up" class="up" aria-label="Kembali ke atas">↑</button>
+
+<!-- PROJECT MODAL -->
+<div id="modal" class="modal" role="dialog" aria-modal="true" hidden>
+<div class="box">
+
+<button id="close" class="x" aria-label="Tutup">✕</button>
+
+<h3 id="m-title"></h3>
+<p id="m-text"></p>
+
+<a href="#kontak" class="btn sm" id="m-cta">
+Diskusi Proyek
+</a>
+
+</div>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

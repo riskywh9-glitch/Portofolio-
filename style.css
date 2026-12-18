@@ -826,3 +826,475 @@ a[href*="github.com"]::before {
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.3.8-.6v-2.1c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.3-5.1-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.4 10.4 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3 0 4.2-2.6 5.2-5.1 5.5.4.3.8 1 .8 2v3c0 .3.2.7.8.6A11.1 11.1 0 0 0 12 .9z'/%3E%3C/svg%3E") !important;
 }
 
+
+/* ===== RI$KI HARDI PREMIUM REDESIGN ===== */
+
+:root{
+  --bg:#050914;
+  --bg2:#0b1425;
+  --bg3:#101e35;
+  --blue:#00aaff;
+  --purple:#00aaff;
+  --border:rgba(0,170,255,.25);
+  --gradient:linear-gradient(135deg,#0077ff,#00d4ff);
+}
+
+body{
+  background:#050914;
+}
+
+.logo{
+  color:#00baff;
+  text-shadow:0 0 15px rgba(0,170,255,.6);
+}
+
+nav ul a:hover,
+nav ul a.active{
+  color:#00baff;
+}
+
+.hero{
+  min-height:88vh;
+  background:
+    linear-gradient(90deg,rgba(3,8,18,.78),rgba(3,8,18,.88)),
+    url('rinjani.jpg') center/cover no-repeat;
+  border-bottom:1px solid rgba(0,170,255,.2);
+}
+
+.hero-grid{
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+}
+
+.hero-text{
+  order:2;
+}
+
+.photo{
+  order:1;
+  width:100%;
+  max-width:440px;
+  height:520px;
+  aspect-ratio:auto;
+  padding:0;
+  border-radius:14px;
+  background:transparent;
+  box-shadow:0 0 35px rgba(0,170,255,.25);
+  overflow:hidden;
+  border:2px solid rgba(0,170,255,.55);
+}
+
+.photo img,
+#foto{
+  width:100% !important;
+  height:100% !important;
+  max-width:none !important;
+  object-fit:cover !important;
+  border-radius:0 !important;
+  border:0 !important;
+}
+
+.initials{
+  border-radius:0;
+  background:#0b1425;
+  color:#00baff;
+}
+
+.hi,
+.section-label,
+.num,
+.about strong,
+.contact b{
+  color:#00baff;
+}
+
+.hero h1{
+  background:linear-gradient(90deg,#ffffff,#00baff);
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+
+.btn{
+  background:var(--gradient);
+  box-shadow:0 0 18px rgba(0,170,255,.15);
+}
+
+.btn.ghost{
+  border-color:#00aaff;
+}
+
+.btn:hover{
+  box-shadow:0 0 25px rgba(0,170,255,.4);
+}
+
+.card:hover,
+.contact a:hover{
+  border-color:#00aaff;
+  box-shadow:0 10px 30px rgba(0,170,255,.12);
+}
+
+.chips span{
+  color:#00baff;
+  border-color:#00aaff;
+  background:rgba(0,170,255,.08);
+}
+
+.box{
+  border-color:#00aaff;
+}
+
+.box h3{
+  color:#00baff;
+}
+
+@media(max-width:760px){
+  .hero{
+    min-height:auto;
+  }
+
+  .hero-grid{
+    grid-template-columns:1fr;
+    gap:30px;
+    text-align:center;
+  }
+
+  .hero-text{
+    order:2;
+  }
+
+  .photo{
+    order:1;
+    width:100%;
+    max-width:340px;
+    height:390px;
+    margin:auto;
+  }
+
+  .btns{
+    justify-content:center;
+  }
+}
+
+/* BLACK & WHITE PREMIUM THEME */
+:root {
+  --bg: #080808;
+  --bg2: #111111;
+  --bg3: #1c1c1c;
+  --purple: #ffffff;
+  --blue: #ffffff;
+  --text: #ffffff;
+  --muted: #bdbdbd;
+  --border: rgba(255,255,255,.2);
+}
+
+body {
+  background: #080808 !important;
+  color: #ffffff !important;
+}
+
+h1,h2,h3,h4,p,a,span {
+  color: #ffffff;
+}
+
+button {
+  background: #ffffff !important;
+  color: #080808 !important;
+}
+
+/* FINAL OVERRIDE - BLACK WHITE */
+:root {
+  --bg: #080808 !important;
+  --bg2: #111111 !important;
+  --bg3: #1c1c1c !important;
+  --purple: #ffffff !important;
+  --blue: #ffffff !important;
+  --text: #ffffff !important;
+  --muted: #bdbdbd !important;
+  --border: rgba(255,255,255,.2) !important;
+  --gradient: linear-gradient(135deg,#ffffff,#999999) !important;
+}
+
+body {
+  background: #080808 !important;
+  color: #ffffff !important;
+}
+
+button {
+  background: #ffffff !important;
+  color: #080808 !important;
+}
+
+
+/* ===== FINAL PREMIUM BLACK WHITE ===== */
+
+:root {
+  --bg: #080808;
+  --bg2: #111111;
+  --bg3: #1c1c1c;
+  --purple: #ffffff;
+  --blue: #ffffff;
+  --text: #ffffff;
+  --muted: #bdbdbd;
+  --border: rgba(255,255,255,.2);
+  --gradient: linear-gradient(135deg,#ffffff,#999999);
+}
+
+body {
+  background: #080808 !important;
+  color: #ffffff !important;
+}
+
+header, section, footer {
+  background-color: transparent;
+}
+
+h1,h2,h3,h4,p,a,span {
+  color: #ffffff;
+}
+
+button, .btn {
+  background: #ffffff;
+  color: #080808;
+  border-color: #ffffff;
+}
+
+button:hover, .btn:hover {
+  background: #cccccc;
+  color: #080808;
+}
+
+.card, .project-card, .skill-card {
+  background: #111111;
+  border-color: rgba(255,255,255,.2);
+}
+
+input, textarea {
+  background: #111111;
+  color: #ffffff;
+  border-color: #555555;
+}
+
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  img {
+    max-width: 100%;
+  }
+}
+
+/* ===== FINAL GLOBAL BLACK & WHITE THEME ===== */
+
+html, body {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+body * {
+  color: #ffffff !important;
+}
+
+body,
+header,
+nav,
+main,
+section,
+footer,
+.hero,
+.container,
+.card,
+.project-card,
+.skill-card,
+.modal,
+.menu,
+#menu {
+  background-color: #000000 !important;
+}
+
+button,
+.btn {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+input,
+textarea,
+select {
+  background: #111111 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #cccccc !important;
+}
+
+a:hover,
+button:hover,
+.btn:hover {
+  color: #cccccc !important;
+}
+
+::selection {
+  background: #ffffff;
+  color: #000000;
+}
+
+
+/* ===== FIX TOTAL SEMUA WARNA TULISAN ===== */
+
+html,
+body,
+body *,
+body *::before,
+body *::after {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+a,
+a:visited,
+a:hover,
+a:active,
+.nav a,
+.nav-link,
+.logo,
+h1, h2, h3, h4, h5, h6,
+p, span, li, label, small,
+strong, b, em, i {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+
+/* ===== FINAL: ALL TEXT PURE WHITE ===== */
+
+:root {
+  --text: #ffffff !important;
+  --muted: #ffffff !important;
+  --purple: #ffffff !important;
+  --blue: #ffffff !important;
+}
+
+html,
+body {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+body *,
+body *::before,
+body *::after {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+}
+
+input,
+textarea,
+select,
+button,
+.btn {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+svg,
+svg * {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+
+/* ===== RI$KI HARDI PREMIUM UPGRADE ===== */
+
+:root {
+  --lux-black: #07090d;
+  --lux-card: #11151d;
+  --lux-white: #f5f7fa;
+  --lux-blue: #399cff;
+  --lux-silver: #bfc8d5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--lux-black);
+  color: var(--lux-white);
+}
+
+header {
+  background: rgba(7, 9, 13, .92);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255,255,255,.09);
+}
+
+.logo {
+  color: var(--lux-white);
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+h1, h2, h3 {
+  color: var(--lux-white);
+  letter-spacing: -.5px;
+}
+
+button, .btn {
+  border-radius: 12px;
+  transition: .3s ease;
+}
+
+button:hover, .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(57,156,255,.2);
+}
+
+.card, .project-card, .skill-card {
+  background: linear-gradient(145deg, #151a24, #0b0e14);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 18px;
+  transition: .3s ease;
+}
+
+.card:hover, .project-card:hover, .skill-card:hover {
+  border-color: var(--lux-blue);
+  transform: translateY(-5px);
+}
+
+img {
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  .wrap {
+    width: 90%;
+  }
+
+  section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 9vw, 3.2rem);
+  }
+}
+
+/* ===== END PREMIUM UPGRADE ===== */
