@@ -218,3 +218,23 @@ footer {
   margin-right: auto;
   text-align: center;
 }
+
+/* FORCE CENTER INTRO */
+main .intro-section {
+  width: 100%;
+  max-width: 100%;
+  margin: 80px auto;
+  padding: 50px 20px;
+  box-sizing: border-box;
+  text-align: center !important;
+}
+
+main .intro-section h2,
+main .intro-section p {
+  width: 100%;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center !important;
+}
+
