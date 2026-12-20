@@ -204,3 +204,17 @@ footer {
   line-height: 1.9;
   max-width: 600px;
 }
+
+.intro-section {
+  text-align: center;
+}
+
+.intro-section h2 {
+  text-align: center;
+}
+
+.intro-section p {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
