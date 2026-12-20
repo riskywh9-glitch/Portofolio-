@@ -181,3 +181,26 @@ footer {
     font-size: 8px;
   }
 }
+
+.intro-section {
+  max-width: 850px;
+  margin: 120px auto 80px;
+  padding: 40px 24px;
+  text-align: left;
+}
+
+.intro-title {
+  color: #fff;
+  font-size: clamp(28px, 5vw, 46px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 18px;
+}
+
+.intro-description {
+  color: #a1a1aa;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 600px;
+}
+
