@@ -183,3 +183,24 @@ footer {
 }
 
 
+
+
+/* INTRODUCTION */
+.intro-section {
+  max-width: 850px;
+  margin: 100px auto 80px;
+  padding: 40px 24px;
+}
+
+.intro-section h2 {
+  color: #fff;
+  font-size: clamp(28px, 5vw, 42px);
+  margin-bottom: 18px;
+}
+
+.intro-section p {
+  color: #a1a1aa;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 600px;
+}
