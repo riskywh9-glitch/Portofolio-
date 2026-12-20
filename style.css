@@ -114,17 +114,17 @@ body {
 .photo-wrap {
   width: min(34vw, 350px);
   aspect-ratio: 4 / 5;
-  overflow: hidden;
-  border: 1px solid #168bff;
-  background: #071426;
-  box-shadow: 0 0 35px rgba(0, 110, 255, .25);
+  overflow: visible;
+  border: none;
+  background: transparent;
+  box-shadow: none;
   animation: appear 1.2s ease both;
 }
 
 .photo-wrap img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   filter: grayscale(100%);
   display: block;
 }
