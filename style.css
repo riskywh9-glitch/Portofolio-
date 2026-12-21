@@ -166,7 +166,7 @@ footer {
   }
 
   .photo-wrap {
-    width: min(92%, 420px);
+    width: min(100%, 500px);
     align-self: center;
   }
 
