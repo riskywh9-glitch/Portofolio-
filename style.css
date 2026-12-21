@@ -166,8 +166,10 @@ footer {
   }
 
   .photo-wrap {
-    width: min(100%, 620px);
+    width: min(100vw, 620px);
+    max-width: 100vw;
     align-self: center;
+    margin-left: calc(50% - 50vw);
   }
 
   .hero h1 {
