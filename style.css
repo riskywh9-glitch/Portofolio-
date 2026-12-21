@@ -112,7 +112,7 @@ body {
 }
 
 .photo-wrap {
-  width: min(42vw, 430px);
+  width: min(48vw, 520px);
   aspect-ratio: 4 / 5;
   overflow: visible;
   border: none;
@@ -166,7 +166,7 @@ footer {
   }
 
   .photo-wrap {
-    width: min(85%, 340px);
+    width: min(92%, 420px);
     align-self: center;
   }
 
